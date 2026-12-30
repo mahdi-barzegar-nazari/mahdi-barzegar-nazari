@@ -22,7 +22,7 @@ Python · JavaScript · C++ · Progressive Web Apps
 
 I care about readable code, automated tests and clear documentation.
 
-I use AI tools to turn ideas into working software, and I handle the requirements, design and testing. I also publish open-source learning resources for CS students.
+I use AI tools to turn ideas into working software, and I handle the requirements, design and testing.
 
 📫 Open to internships and junior roles. The fastest way to reach me is [email](mailto:m.barzegar.nazari@gmail.com).
 
@@ -30,30 +30,13 @@ I use AI tools to turn ideas into working software, and I handle the requirement
 
 ## Featured Projects
 
-### 🌐 [Resilient AI Gateway](https://github.com/mahdi-barzegar-nazari/resilient-ai-gateway)
-A Telegram + Bale assistant with automatic Groq ⇄ Gemini failover that understands voice, images, PDFs and links. Layered architecture with offline tests, Docker and CI.
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-### 🤖 [Personal Agent](https://github.com/mahdi-barzegar-nazari/personal-agent)
-A private assistant for tasks, exams and reminders in plain Persian, with study plans and sourced web answers. Nothing is saved or deleted without a confirmation.
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-### 🕵️ [Spyfall PWA](https://github.com/mahdi-barzegar-nazari/spyfall) · [Live demo](https://jasoosbazi.vercel.app/)
-An offline-first party game for one shared phone, in Persian and English, with 8 themes, Web Audio cues and Canvas scorecards. No runtime dependencies.
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-
-### 🎭 [Mafia PWA](https://github.com/mahdi-barzegar-nazari/mafia) · [Live demo](https://mahdi-barzegar-nazari.github.io/mafia/)
-An offline-first moderator assistant for the Mafia party game, in Persian and English, built on a separate, tested rules engine with undo and save/resume.
-
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-
-### 💡 [CS & Learning Prompt Library](https://github.com/mahdi-barzegar-nazari/prompt-library)
-Nine portable prompts for tutoring, coaching and planning, validated on every commit by a dependency-free Python linter and tests.
-
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+| Project | What it is |
+| :--- | :--- |
+| 🌐&nbsp;**[Resilient&nbsp;AI&nbsp;Gateway](https://github.com/mahdi-barzegar-nazari/resilient-ai-gateway)** | A Telegram + Bale assistant with automatic Groq ⇄ Gemini failover that understands voice, images, PDFs and links. Layered architecture with offline tests, Docker and CI.<br/><br/>![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| 🤖&nbsp;**[Personal&nbsp;Agent](https://github.com/mahdi-barzegar-nazari/personal-agent)** | A private assistant for tasks, exams and reminders in plain Persian, with study plans and sourced web answers. Nothing is saved or deleted without a confirmation.<br/><br/>![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white) ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| 🕵️&nbsp;**[Spyfall&nbsp;PWA](https://github.com/mahdi-barzegar-nazari/spyfall)**<br/>[Live demo](https://jasoosbazi.vercel.app/) | An offline-first party game for one shared phone, in Persian and English, with 8 themes, Web Audio cues and Canvas scorecards. No runtime dependencies.<br/><br/>![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![Vercel](https://img.shields.io/badge/-Vercel-000000?style=flat-square&logo=vercel&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| 🎭&nbsp;**[Mafia&nbsp;PWA](https://github.com/mahdi-barzegar-nazari/mafia)**<br/>[Live demo](https://mahdi-barzegar-nazari.github.io/mafia/) | An offline-first moderator assistant for the Mafia party game, in Persian and English, built on a separate, tested rules engine with undo and save/resume.<br/><br/>![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black) ![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
+| 💡&nbsp;**[CS&nbsp;&&nbsp;Learning<br/>Prompt&nbsp;Library](https://github.com/mahdi-barzegar-nazari/prompt-library)** | Nine portable prompts for tutoring, coaching and planning, validated on every commit by a dependency-free Python linter and tests.<br/><br/>![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/-GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) |
 
 📘 **Also:** [Python Learning](https://github.com/mahdi-barzegar-nazari/python-learning), my Python notebooks and exercises.
 
